@@ -1,1 +1,0 @@
-Assembly guide here
