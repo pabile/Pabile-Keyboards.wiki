@@ -6,10 +6,12 @@ This guide is intended for P20 with PCB version 6 and 7. Older version PCBs may 
 | 1   | P20 PCB     |
 | 1   | P20 Top Plate |
 | 1   | Pro Micro with pin headers |
+| 1   | Tact switch |
 | 20  | Diodes (either THT or SOD-123 package) |
 | 16  | SK6812 RGB LEDs |
 | up to 20 | MX compatible switches |
 | up to 4 | EC11 Rotary Encoders |
+| 1 set | Compatible keycaps and knobs |
 
 ## Required tools
 <ul>
