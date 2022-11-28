@@ -12,6 +12,7 @@ This guide is intended for P20 with PCB version 6. Older version PCBs may follow
 | 16  | SK6812 RGB LEDs |
 | up to 20 | MX compatible switches |
 | up to 4 | EC11 Rotary Encoders |
+| up to 3 | Set of 2u PCB mount stabilizer |
 | 1 set | Compatible keycaps and knobs |
 
 Additional component for P20v7 PCB
@@ -19,17 +20,32 @@ Additional component for P20v7 PCB
 | --- | ----------- |
 | up to 19 | Kailh CPG151101S11 or compatible sockets |
 
+P20v7 is fixed with its full grid layout. Stabilizers are not required for P20v7.
+
 ## Required tools
 <ul>
 <li>Solder iron and solder wire</li>
 <li>Flush cutter</li>
 <li>Electrical tape</li>
+<li>Tweezers</li>
 </ul>
 
 ## Preparations
+There are at least 24 layouts that can be set for P20v6 PCB. It is important that the final layout be decided since all components are soldered. Changing the layout afterwards will require removable/desolder of Pro Micro and other components. 
+
 
 
 ## Soldering
-
+<ol>
+<li>Seat and solder diodes to PCB</li>
+<li>Seat and solder RGB LEDs to PCB. GND is position on the top right most pad.</li>
+<li>Seat and solder pin headers to PCB.</li>
+<li>Seat and solder EC11 encoders to the PCB. For the encoder that seats on the side of the Pro Micro, it is advisable to trim its pins by at least 1mm so that it will not protrude and cause short circuit with the Pro Micro USB port.</li>
+<li>If using stabilizers, seat stabilizers to its position/s.</li>
+<li>Seat switches to the top plate. Then seat/position on to the PCB. Firm but gentle press may be required to properly seat the switches' pins to the PCB.</li>
+<li>Solder switches</li>
+<li>Apply tape on the exposed pins on the Pro Micro area to prevent short circuit.</li>
+<li>Seat and solder Pro Micro. Trim excess pins on the bottom of the Pro Micro.</li>
+</ol>
 
 ## Casing
