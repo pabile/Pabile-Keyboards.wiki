@@ -1,8 +1,4 @@
-# Assembly guide for P2
-
-
-
-### Parts List
+## Parts List
 | Qty | Description |
 | --- | ----------- |
 | 1   | [P2 PCB](https://github.com/pabile/pee-two/tree/main/pcb) |
@@ -13,7 +9,7 @@
 | up to 2 | MX compatible switches with keycaps |
 | 1   | USB Cable |
 
-### Required tools
+## Required tools
 <ul>
     <li>Solder iron and solder wire</li>
     <li>Flush cutter</li>
