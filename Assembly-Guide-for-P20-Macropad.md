@@ -1,6 +1,7 @@
-This guide is intended for P20 with PCB version 6 and 7. Older version PCBs may follow [this guide](https://pabileonline.blogspot.com/2020/01/pabile20.html).
+This guide is intended for P20 with PCB version 6. Older version PCBs may follow [this guide](https://pabileonline.blogspot.com/2020/01/pabile20.html).
 
 ## Parts List
+
 | Qty | Description |
 | --- | ----------- |
 | 1   | P20 PCB     |
@@ -12,6 +13,11 @@ This guide is intended for P20 with PCB version 6 and 7. Older version PCBs may 
 | up to 20 | MX compatible switches |
 | up to 4 | EC11 Rotary Encoders |
 | 1 set | Compatible keycaps and knobs |
+
+Additional component for P20v7 PCB
+| Qty | Description |
+| --- | ----------- |
+| up to 19 | Kailh CPG151101S11 or compatible sockets |
 
 ## Required tools
 <ul>
