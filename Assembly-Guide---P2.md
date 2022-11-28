@@ -19,15 +19,21 @@
 
 ## Preparations
 Cut the pin header provided with the Pro Micro to 3 with each header having 4 pins. 
-
 <picture>
-    <img src="">
-</picture>
-
-To test Pro Micro, flashing this [pre-compiled firmware](https://github.com/pabile/Pabile-Keyboards/blob/main/firmware_precompiled/vial/pabile_p2_vial.hex). Then short either of these pins:
-
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-003.jpg" width="800">
 <picture>
-    <img src="">
-</picture>
 
-These should register as numbers 1 and 2.
+To test Pro Micro, flashing this [pre-compiled firmware](https://github.com/pabile/Pabile-Keyboards/blob/main/firmware_precompiled/vial/pabile_p2_vial.hex). Short either of these pins: D3 and D7; or D2 and D7 - these should register as numbers 1 and 2.
+
+Ground pin for the RGB LED is located at the top right most pin when looking at the bottom of PCB.
+        <picture>
+          <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-bottom.png">
+        </picture>
+
+
+## Soldering components to PCB
+<ol>
+    <li>
+        Seat and solder switch sockets and RGB LEDs. 
+    </li>
+</ol>
