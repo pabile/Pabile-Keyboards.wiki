@@ -17,3 +17,17 @@
     <li>optional third (helping) hand and/or small clamps</li>
 </ul>
 
+## Preparations
+Cut the pin header provided with the Pro Micro to 3 with each header having 4 pins. 
+
+<picture>
+    <img src="">
+</picture>
+
+To test Pro Micro, flashing this [pre-compiled firmware](https://github.com/pabile/Pabile-Keyboards/blob/main/firmware_precompiled/vial/pabile_p2_vial.hex). Then short either of these pins:
+
+<picture>
+    <img src="">
+</picture>
+
+These should register as numbers 1 and 2.
