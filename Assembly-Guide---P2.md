@@ -27,10 +27,9 @@ To test Pro Micro, flashing this [pre-compiled firmware](https://github.com/pabi
 
 Ground pin for the RGB LED is located at the top right most pin when looking at the bottom of PCB. 
 
-
-        <picture>
-          <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-bottom.png">
-        </picture>
+<picture>
+    <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-bottom.png">
+</picture>
 
 
 ## Soldering components to PCB
