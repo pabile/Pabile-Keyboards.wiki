@@ -47,8 +47,14 @@ Ground pin for the RGB LED is located at the top right most pin when looking at 
         Seat and solder Pro Micro to the PCB. Top of Pro Micro is facing bottom of PCB. 
     </li>
 </ol>
-	    <picture>
-               <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-008.jpg">
-        </picture>
+<picture>
+    <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-008.jpg">
+</picture>
 		
 ## 3D Printed Casing
+
+The casing in [this link](https://www.thingiverse.com/thing:5142409) is intended for this Pro Micro. Adjustment on the USB port side is needed if using other Pro Micro.
+
+<picture>
+    <img src="https://github.com/pabile/pee-two/blob/main/img/promicro-typec-sm.jpg" width="600">
+</picture>
