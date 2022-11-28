@@ -43,9 +43,15 @@ Ground pin for the RGB LED is located at the top right most pin when looking at 
     <li>
         Optional: seat and solder EC11 encoder to the PCB
     </li>
+	<li>
+	    Apply electrical tape on the bottom of the PCB to prevent short circuit with the Pro Micro 
+	</li>
     <li>
         Seat and solder Pro Micro to the PCB. Top of Pro Micro is facing bottom of PCB. 
     </li>
+	<li>
+	    Trim excess pins at the bottom of the Pro Micro
+	</li>
 </ol>
 <picture>
     <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-008.jpg">
