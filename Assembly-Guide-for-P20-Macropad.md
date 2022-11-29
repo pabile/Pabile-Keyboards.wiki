@@ -38,9 +38,10 @@ There are at least 24 layouts that can be set for P20v6 PCB. It is important tha
 ## Soldering
 <ol>
 <li>Seat and solder diodes to PCB</li>
-<li>Seat and solder RGB LEDs to PCB. GND is position on the top right most pad.</li>
+<li>Seat and solder RGB LEDs to PCB. GND is position on the top right most pad for P20v6. For P20v7, GND position is marked with a dot.</li>
+<li>For P20v7, seat and solder switch sockets to PCB. Hard press may be required to properly seat these sockets - lay the PCB on a flat and stable surface before pressing to avoid damaged on the PCB. Ignore this step for older PCB versions.</li>
 <li>Seat and solder pin headers to PCB.</li>
-<li>Seat and solder EC11 encoders to the PCB. For the encoder that seats on the side of the Pro Micro, it is advisable to trim its pins by at least 1mm so that it will not protrude and cause short circuit with the Pro Micro USB port.</li>
+<li>Seat and solder EC11 encoders to the PCB. For the encoder that seats on the side of the Pro Micro, it is advisable to trim its pins by at least 1mm so that it will not protrude and cause short circuit with the Pro Micro USB port. For P20v7, jump to step 8.</li>
 <li>If using stabilizers, seat stabilizers to its position/s.</li>
 <li>Seat switches to the top plate. Then seat/position on to the PCB. Firm but gentle press may be required to properly seat the switches' pins to the PCB.</li>
 <li>Solder switches</li>
@@ -49,3 +50,6 @@ There are at least 24 layouts that can be set for P20v6 PCB. It is important tha
 </ol>
 
 ## Casing
+3D design files for PCB v6 and older are available in the [_casings folder](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p20).
+
+P20v7 DIY kits comes with a bottom cover to make a <i>skeleton</i> kit. Drawings for the stacked acrylic casing to be uploaded.
