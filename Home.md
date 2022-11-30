@@ -2,7 +2,7 @@ Welcome to the Pabile-Keyboards wiki!
 
 These pages are works in progress.
 
-## New release
+## Latest release
 
 <picture>
 <img src="https://user-images.githubusercontent.com/1162412/204763191-ff9a4f1d-43f4-40fa-a501-185fee870a16.png" width="800">
