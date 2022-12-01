@@ -24,7 +24,7 @@ P45, 45-key staggered fixed layout with rotary encoder. Features south-facing sw
 
 ## Photos
 
-Most of these folders are dumps. May contain photos from assembly to side-projects.
+Most of these folders are unfiltered/unedited. May contain photos from assembly to side-projects.
 
 [Stacked acrylic casings](https://photos.app.goo.gl/xKJEP1JkhWzEbJLE7)
 
