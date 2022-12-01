@@ -65,5 +65,8 @@ Shown below are set of P20s. First two on the left are P20v6 - one in 3D printed
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p20-comparison.jpg" width="600">
 </picture>
 
-
 P20v7 DIY kits comes with a bottom cover to make a <i>skeleton</i> kit. Drawings for the stacked acrylic casing to be uploaded. 
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p20v7-pcb-diy-kit.jpg" width="600">
+</picture>
