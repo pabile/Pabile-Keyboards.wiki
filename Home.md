@@ -14,7 +14,7 @@ P45, 45-key staggered fixed layout with rotary encoder. Features south-facing sw
 
 ### P20v7 Macropad
 
-20-key 4x5 grid macropad that features hot swap switch sockets, RGB backlight and up to 4 rotary encoders. 
+20-key 4x5 grid macropad that features hot swap switch sockets, RGB backlight and up to 4 rotary encoders. Available in DIY kit (below) or in fully assembled with stacked acrylic casing. 
 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p20v7-pcb-diy-kit.jpg" width="600">
