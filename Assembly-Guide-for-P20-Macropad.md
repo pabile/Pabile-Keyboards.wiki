@@ -1,4 +1,4 @@
-This guide is intended for P20 with PCB version 6. Older version PCBs may follow [this guide](https://pabileonline.blogspot.com/2020/01/pabile20.html).
+This guide is intended for P20 with PCB version 6. Older versions may follow [this guide](https://pabileonline.blogspot.com/2020/01/pabile20.html).
 
 ## Parts List
 
@@ -50,6 +50,12 @@ There are at least 24 layouts that can be set for P20v6 PCB. It is important tha
 </ol>
 
 ## Casing
-3D design files for PCB v6 and older are available in the [_casings folder](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p20).
+3D design files for PCB v6 and older are available in the [_casings folder](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p20). Each 3D printed casings will require at least 4pcs M2x6mm screws. 
 
-P20v7 DIY kits comes with a bottom cover to make a <i>skeleton</i> kit. Drawings for the stacked acrylic casing to be uploaded.
+Stacked acrylic casings will require M2 bolts and stand offs. There are also two versions of the top most sheet: one for those with 4 encoders; and, open top version for all others. 
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p20-acrylic-weather.jpg" width="600">
+</picture>
+
+P20v7 DIY kits comes with a bottom cover to make a <i>skeleton</i> kit. Drawings for the stacked acrylic casing to be uploaded. 
