@@ -26,7 +26,7 @@ P45, 45-key staggered fixed layout with rotary encoder. Features south-facing sw
 
 Most of these folders are dumps. May contain photos from assembly to side-projects.
 
-[Google Photos folder for those in stacked acrylic casings](https://photos.app.goo.gl/xKJEP1JkhWzEbJLE7).
+[Stacked acrylic casings](https://photos.app.goo.gl/xKJEP1JkhWzEbJLE7)
 
 [P42 Keyboard](https://photos.app.goo.gl/NcJWtpGZqN76djiB9)
 
