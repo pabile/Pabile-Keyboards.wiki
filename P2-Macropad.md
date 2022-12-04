@@ -1,3 +1,12 @@
+Pabile 2-Key aka _**P2**_ aka _**Pee-Two**_ is a 2-key macro pad. P2 features hot swap switch sockets, RGB backlights and an optional rotary encoder. PCB gerber files can be found at [https://github.com/pabile/pee-two](https://github.com/pabile/pee-two) and updated configuration files are shared here: [https://github.com/pabile/Pabile-Keyboards](https://github.com/pabile/Pabile-Keyboards).
+
+<picture>
+<img src="https://github.com/pabile/pee-two/raw/2e16d40bc188a089ef017f76e408057dc2d90b49/img/_DSC8363-sm.jpg" width="600">
+</picture>
+
+
+# Assembly Guide
+
 ## Parts List
 | Qty | Description |
 | --- | ----------- |
@@ -62,5 +71,5 @@ Ground pin for the RGB LED is located at the top right most pin when looking at 
 The 3D printed casing in [this link](https://www.thingiverse.com/thing:5142409) is intended for this Pro Micro. Adjustment on the USB port side is needed if using other Pro Micro.
 
 <picture>
-    <img src="https://github.com/pabile/pee-two/blob/main/img/promicro-typec-sm.jpg" width="600">
+    <img src="https://github.com/pabile/pee-two/blob/main/img/promicro-typec-sm.jpg" width="300">
 </picture>
