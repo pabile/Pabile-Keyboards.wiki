@@ -13,7 +13,7 @@ Pabile 2-Key aka _**P2**_ aka _**Pee-Two**_ is a 2-key macro pad. P2 features ho
 | 1   | [P2 PCB](https://github.com/pabile/pee-two/tree/main/pcb) |
 | 1   | Pro Micro with pin headers   |
 | 2   | Kailh CPG151101S11 or compatible sockets |
-| 1   | EC11 Rotary Encoder with knob |
+| up to 1   | EC11 Rotary Encoder with knob |
 | 2   | SK6812 RGB LED |
 | up to 2 | MX compatible switches with keycaps |
 | 1   | USB Cable |
