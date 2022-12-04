@@ -28,8 +28,9 @@ Pabile 2-Key aka _**P2**_ aka _**Pee-Two**_ is a 2-key macro pad. P2 features ho
 
 ## Preparations
 Cut the pin header provided with the Pro Micro to 3 with each header having 4 pins. 
+
 <picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-003.jpg" width="800">
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-003.jpg" width="600">
 </picture>
 
 To test Pro Micro, flashing this [pre-compiled firmware](https://github.com/pabile/Pabile-Keyboards/blob/main/firmware_precompiled/vial/pabile_p2_vial.hex). Short either of these pins: D3 and D7; or D2 and D7 - these should register as numbers 1 and 2.
