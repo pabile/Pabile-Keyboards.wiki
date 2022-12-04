@@ -59,7 +59,7 @@ There are at least 24 layouts that can be set for P20v6 PCB. It is important tha
 <li>Seat and solder Pro Micro. Trim excess pins on the bottom of the Pro Micro.</li>
 </ol>
 
-## Casing
+# Casing
 
 3D design files for PCB v6 and older are available in the [_casings folder](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p20). Each 3D printed casings will require at least 4pcs M2x6mm screws. 
 
