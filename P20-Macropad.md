@@ -4,7 +4,7 @@ Pabile 20-key or _**P20**_ was initially designed for ALPS switches and rotary e
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p20v1-000.jpg" width="600">
 </picture>
 
-As of 20221026, _**ver6**_ and _**ver7**_ are available and out in the market. _**ver6**_ PCBs supports multiple layouts but will require switches to be soldered. _**ver7**_ on the other hand, have limited layout options but supports hot swap switches.
+As of 20221026, _**ver6**_ and _**ver7**_ are available and out in the market. _**ver6**_ PCBs supports multiple layouts but will require switches to be soldered. _**ver7**_ on the other hand, have limited layout options but supports hot swap switches. [More photos here](https://photos.app.goo.gl/ApguJkpue5pcLiNa9).
 
 
 # Assembly Guide for P20 Macropad
