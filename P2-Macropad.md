@@ -1,4 +1,4 @@
-Pabile 2-Key aka _**P2**_ aka _**Pee-Two**_ is a 2-key macro pad. P2 features hot swap switch sockets, RGB backlights and an optional rotary encoder. PCB gerber files can be found at [https://github.com/pabile/pee-two](https://github.com/pabile/pee-two) and updated configuration files are shared here: [https://github.com/pabile/Pabile-Keyboards](https://github.com/pabile/Pabile-Keyboards).
+Pabile 2-Key aka _**P2**_ aka _**Pee-Two**_ is a 2-key macro pad. P2 features hot swap switch sockets, RGB backlights and an optional rotary encoder. PCB gerber files can be found at [https://github.com/pabile/pee-two](https://github.com/pabile/pee-two) and updated configuration files are shared here: [https://github.com/pabile/Pabile-Keyboards](https://github.com/pabile/Pabile-Keyboards). [More photos here](https://photos.app.goo.gl/MaKPjgtoESiagEt8A).
 
 <picture>
 <img src="https://github.com/pabile/pee-two/raw/2e16d40bc188a089ef017f76e408057dc2d90b49/img/_DSC8363-sm.jpg" width="600">
