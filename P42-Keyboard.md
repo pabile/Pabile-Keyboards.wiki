@@ -28,8 +28,8 @@ PCB version 5 supports 2U Space.
 | 1   | P42 PCB |
 | 1   | Pro Micro with pin headers |
 | 1   | Tact Switch |
-| 1   | Resistor SOD-123 |
-| 42  | 1N4148 Diode SOD-323 |
+| 1   | Resistor SOD-323 |
+| 42  | 1N4148 Diode SOD-123 |
 | 40  | SK6812 Mini-E RGB LED (older version uses WS2128B) |
 | 40  | Kailh CPG151101S11 or compatible sockets |
 | 2   | EC11 Rotary Encoders |
