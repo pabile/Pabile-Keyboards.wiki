@@ -45,7 +45,7 @@ Optional slide switch may be soldered at the bottom PCB. This switch is connecte
 
 # Casing
 
-When choosing [3D printed casing](https://www.thingiverse.com/thing:4631730) for this keyboard, and since the Pro Micro can be positioned on either top or bottom, take note of the USB port outlet on the designs. It is also important to note that long Pro Micros won't fit with these 3D printed casings. Choose p42ble-ctrl-cover.stl if will use Feather BLE.
+A bottom cover for the P42 can be downloaded on [thingiverse](https://www.thingiverse.com/thing:4524962). Take note of the Fusion360 backup/archive and drawing (dxf) files that are also available as _thing files_. Aside from the bottom cover, this [3D printed casing](https://www.thingiverse.com/thing:4631730) is also available. Long Pro Micros won't fit with these 3D printed casings though. _M2 screws_ are required.
 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p42_casing_v12.png" width="600">
