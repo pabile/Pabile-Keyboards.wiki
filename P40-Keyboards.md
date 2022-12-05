@@ -1,6 +1,6 @@
 There are two variants of the Pabile 40-Key or _**P40**_ keyboards. P40 started with a staggered 4x10 grid also intended to be used with ALPS switches. This is the keyboard that made it to [QMK's configurator](https://config.qmk.fm/#/pabile/p40/LAYOUT_ortho_4x10). This is the version that is [shared here](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p40). 
 
-The second variant is in ortholinear. The most recent version of P40 Ortho support hot swap (north facing) switches and per key RGB backlights. 
+The second variant is in ortholinear. The most recent version of P40 Ortho support hot swap (north facing) switches and per key RGB backlights. Support for ALPS switches were dropped in this version. 
 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-005.jpg" width="600">
@@ -25,8 +25,35 @@ Photo of the bottom PCB with all components installed.
 | 1   | Pro Micro with pin headers |
 | 40  | 1N4148 Diodes THT |
 | 40  | MX or Alps compatible switches |
+| 40  | (optional) 3mm LEDs |
 
+### Soldering
+
+Pro Micro is oriented as shown below (bottom of PCB facing bottom of Pro Micro):
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-stag-0.01.jpg" width="600">
+</picture>
 
 ## For P40 Ortholinear
 
 ### Parts List
+
+| Qty | Description |
+|-----|-------------|
+| 1   | P40 PCB |
+| 1   | Pro Micro with pin headers |
+| 40  | 1N4148 SOD-123 Diodes | 
+| 40  | Kailh CPG151101S11 or compatible sockets |
+| 40  | SK6812 Mini-E RGB LED (older version uses WS2128B) |
+| 1   | (optional) 2u PCB Mount Stabilizer |
+
+### Preparations
+
+As shown in image below, six pin headers needs to be pushed from its holder as not to hinder with the MX switches. There should be no exposed pins and just enough solder should be applied.
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-pcb-01.jpg" width="600">
+</picture>
+
+
