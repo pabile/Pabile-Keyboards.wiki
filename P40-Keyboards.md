@@ -12,9 +12,16 @@ Photo of the bottom PCB with all components installed.
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-pcb-00.jpg" width="600">
 </picture>
 
+Another release is a hotswap version of staggered P40. This shares pin outs with the most recent release of P40 with SK6812 LEDs, P40v3.
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-stag-05.jpg" width="600">
+</picture>
+
+
 # Assembly Guide
 
-## For P40 Staggered
+## For P40 Staggered (old)
 
 ### Parts List
 
@@ -57,3 +64,8 @@ As shown in image below, six pin headers needs to be pushed from its holder as n
 </picture>
 
 
+# Casing
+
+Old staggered version may use [this](https://www.thingiverse.com/thing:4064740). [This stacked acrylic casing](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p40/stag%20p40sv2) is designed for later version with hotswap sockets.
+
+[This stacked acrylic](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p40/ortho/p40v3) casing is designed for ortholinear variant with hotswap sockets. M2 bolts and stand offs are required.
