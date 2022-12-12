@@ -6,6 +6,12 @@ Pabile 20-key or _**P20**_ was initially designed for ALPS switches and rotary e
 
 As of 20221026, _**ver6**_ and _**ver7**_ are available and out in the market. _**ver6**_ PCBs supports multiple layouts but will require switches to be soldered. _**ver7**_ on the other hand, have limited layout options but supports hot swap switches. [More photos here](https://photos.app.goo.gl/ApguJkpue5pcLiNa9).
 
+| Version | Encoder | Hot swap | RGB Backlight | ALPS Switch Support | Layout |
+|---|---|---|---|---|---|
+| P20v7   | At least 1, up to 4 | Yes      | Yes           | No  | Fixed |
+| P20v6   | Up to 4             | No        | Yes           | Yes | Grid / Numpad |
+| P20v5   | Up to 4             | No      | No            | Yes |  Grid / Numpad |
+| P20v1   | 2                   | No       | No            | Yes | Grid / Numpad |
 
 # Assembly Guide for P20 Macropad
 This guide is intended for P20 with PCB version 6. Older versions may follow [this guide](https://pabileonline.blogspot.com/2020/01/pabile20.html).
