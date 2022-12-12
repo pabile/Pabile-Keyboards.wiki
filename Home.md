@@ -1,32 +1,10 @@
-Welcome to the Pabile Keyboards and Macro Pads!
+Welcome to the Pabile Keyboards!
 
-Pabile Keyboards are programmable mechanical keyboards focused on 40% layout for compact and portability. Most releases features detachable MX compatible switches (hot swap) for wide range of options. To know more about mechanical keyboards, visit [keyboard.university](https://www.keyboard.university/).
+Pabile Keyboards are programmable mechanical keyboards and macro pads. Most of these keyboards features detachable MX compatible switches (hot swap) and typically comes with rotary encoders - some call these _knobs_ or dials. 
 
-Assigning function on each key, and encoder (typically called _knob_), can easily be done using [VIAL](https://get.vial.today/) configurator. More details on [Vial configurator manual.](https://get.vial.today/manual/) 
+Assigning function on each key and/or encoder can easily be done using [VIAL](https://get.vial.today/)'s GUI configurator. Each key is not limited to one function but can be a combination of functions, called macro. Get more information on the Vial GUI and its capabilities through its [manual.](https://get.vial.today/manual/) 
 
-To unlock more functionality, hard coding/programming can be done using and guided by these [QMK configurations](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile).
-
-## Featured release
-
-### P45 Keyboard
-
-P45, 45-key staggered fixed layout with rotary encoder. Features south-facing switch sockets and per-key RGB backlight. Available in [barebones](https://www.facebook.com/commerce/products/6047686601921729/) kits and [PCB only](https://www.facebook.com/commerce/products/5640729572642529/) kits.
-
-<picture>
-<img src="https://user-images.githubusercontent.com/1162412/204763191-ff9a4f1d-43f4-40fa-a501-185fee870a16.png" width="600">
-</picture>
-
-[more photos](https://photos.app.goo.gl/VNbTBTBJWnnbAinH7)
-
-### P20v7 Macropad
-
-20-key 4x5 grid macropad that features hot swap switch sockets, RGB backlight and up to 4 rotary encoders. Available in DIY kit (below) or in fully assembled with stacked acrylic casing. 
-
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p20v7-pcb-diy-kit.jpg" width="600">
-</picture>
-
-[more photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9)
+To unlock even more functionality, hardcoding can be done by compiling your custom firmware with [QMK Firmware](https://docs.qmk.fm/) guided by these [configurations](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile). 
 
 ## Photos
 
@@ -46,3 +24,20 @@ Most of these folders are unfiltered/unedited. May contain photos from assembly 
 
 [P2 Macropad](https://photos.app.goo.gl/MaKPjgtoESiagEt8A)
 
+
+
+## Online stores
+
+[fb.com/pabilekeyboards/shop](https://fb.com/pabilekeyboards/shop) 
+
+[lazada.com.ph](https://lazada.com.ph/pabile) 
+
+[shopee.ph](https://shopee.ph/pabilemariano) 
+
+## Wireless
+
+The [P42](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard) was designed to accommodate **any** of the two micro controllers - **Pro Micro** or **Adafruit Feather 32u4 Bluefruit LE**. Using **Adafruit Feather 32u4 Bluefruit LE** instead of Pro Micro will give P42 wireless connection through BLE. Test, configurations and modifications can be found [here](https://pabileonline.blogspot.com/2020/10/my-experience-with-adafruit-feather.html).
+
+Bluetooth LE option can be achieved by replacing the Pro Micro with [NRFMICRO](https://github.com/joric/nrfmicro) or [similar products](https://github.com/joric/nrfmicro/wiki/Alternatives). Most, but not all, keyboards and macro pads on this page were tested with NRFMICRO. Aside from additional hardware, hardcoding is required to compile and change configuration of each key. Shared in [this folder](https://github.com/pabile/Pabile-Keyboards/tree/main/zmk/app/boards/shields) are those I recently tested and configured to work with NRFMICRO. 
+
+I have limited knowledge and experience with these controllers and its configurations. Please seek official documentation for guidance. 
