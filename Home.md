@@ -16,7 +16,7 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 | [P40v1 Staggered](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p40) | No  | No  | No  | Yes |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | P40v3 Staggered                                                                 | No  | Yes | Yes | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | [P40v1 Ortho](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | No  | No  | Yes |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
-| P40v2 Ortho                                                                     | Yes | Yes | No  | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
+| P40v2 Ortho                                                                     | No  | Yes | No  | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | [P40v3 Ortho](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | Yes | Yes | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | [P20v7 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P20-Macropad)  | 4   | Yes | Yes | No  |  [Photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9) |
 | [P20v6 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P20-Macropad)  | 4   | No  | Yes | Yes |  [Photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9) |
