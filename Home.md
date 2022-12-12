@@ -1,4 +1,10 @@
-Welcome to the Pabile-Keyboards wiki! These pages are works in progress.
+Welcome to the Pabile Keyboards and Macro Pads!
+
+Pabile Keyboards are programmable mechanical keyboards focused on 40% layout for compact and portability. Most releases features detachable MX compatible switches (hot swap) for wide range of options. To know more about mechanical keyboards, visit [keyboard.university](https://www.keyboard.university/).
+
+Assigning function on each key, and encoder (typically called _knob_), can easily be done using [VIAL](https://get.vial.today/) configurator. More details on [Vial configurator manual.](https://get.vial.today/manual/) 
+
+To unlock more functionality, hard coding/programming can be done using and guided by these [QMK configurations](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile).
 
 ## Featured release
 
