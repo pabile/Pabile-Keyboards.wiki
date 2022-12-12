@@ -6,25 +6,19 @@ Assigning function on each key and/or encoder can easily be done using [VIAL](ht
 
 To unlock even more functionality, hardcoding can be done by compiling your custom firmware with [QMK Firmware](https://docs.qmk.fm/) guided by these [configurations](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile). 
 
-## Photos
+# Keyboards and Macro Pads
 
-Most of these folders are unfiltered/unedited. May contain photos from assembly to side-projects.
+| Item | Photos | 
+|------|--------|
+| [P45 keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P45-Keyboard) | Photos |
+| [P42 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard) | [Photos](https://photos.app.goo.gl/NcJWtpGZqN76djiB9) |
+| [P40 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards) | [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
+| [P20 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P20-Macropad) | [Photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9) |
+| [P12 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P12-Macropad) | [Photos](https://photos.app.goo.gl/p5q8qHEdS5mUjZWX9) |
+| [P9 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P9-Macropad) | [Photos](https://photos.app.goo.gl/RfAVnaHXKFZtiGJy8) |
+| [P2 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P2-Macropad) | [Photos](https://photos.app.goo.gl/MaKPjgtoESiagEt8A) |
 
-[Stacked acrylic casings](https://photos.app.goo.gl/xKJEP1JkhWzEbJLE7)
-
-[P42 Keyboard](https://photos.app.goo.gl/NcJWtpGZqN76djiB9)
-
-[P40 Keyboard](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6)
-
-[P20 Macropad](https://photos.app.goo.gl/ApguJkpue5pcLiNa9)
-
-[P12 Macropad](https://photos.app.goo.gl/p5q8qHEdS5mUjZWX9)
-
-[P9 Macropad](https://photos.app.goo.gl/RfAVnaHXKFZtiGJy8)
-
-[P2 Macropad](https://photos.app.goo.gl/MaKPjgtoESiagEt8A)
-
-
+[More stacked acrylic casing photos](https://photos.app.goo.gl/xKJEP1JkhWzEbJLE7)
 
 ## Online stores
 
