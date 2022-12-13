@@ -1,4 +1,4 @@
-# Notes. Tips. To do.
+Notes. Tips. To do.
 
 ## Pro Micro
 
@@ -13,9 +13,6 @@ Pro Micro pin headers on newer released PCBs have bigger hole, 1.4mm. This will 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/sip_socket_female_03.jpg" width="300">
 </picture> 
-
-
-
 
 
 ## ZMK 
