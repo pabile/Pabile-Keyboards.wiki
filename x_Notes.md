@@ -2,7 +2,7 @@ Notes. Tips. To do.
 
 ## Pro Micro
 
-Pro Micro pin headers on newer released PCBs have bigger hole, 1.4mm. This will enable use of [below product](https://www.diykeyboards.com/parts/product/single-row-40pin-2-54mm-round-female-sip-socket-pin-header) to properly sit with minimal addition to height. The drawback of using these sockets is that a rather uncommon 0.5mm pins or wires are need to replace the pin headers that comes with the Pro Micro.
+Pro Micro pin headers on newer released PCBs have bigger hole, 1.4mm. This will enable use of [below product](https://www.diykeyboards.com/parts/product/single-row-40pin-2-54mm-round-female-sip-socket-pin-header) to properly sit with minimal addition to height. One disadvantage of using these sockets is that 0.5mm pins/wires are needed - pin headers that comes with the Pro Micro will not fit.
 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/sip_socket_female_01.jpg" width="300">
@@ -13,6 +13,8 @@ Pro Micro pin headers on newer released PCBs have bigger hole, 1.4mm. This will 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/sip_socket_female_03.jpg" width="300">
 </picture> 
+
+
 
 
 ## ZMK 
