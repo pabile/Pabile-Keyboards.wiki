@@ -10,7 +10,7 @@ P9 or Pabile 9-key is a 3x3 grid macro pad that can accommodate up to 3 rotary e
 
 # Casing 
 
-When choosing casings, take note of the pcb version. STL file for P9v1 is limited to short Pro Micros - those with height same as those in micro USB port. Fusion 360 archive file is also shared [here](https://www.thingiverse.com/thing:4677608/files) for customization and/or revisions.
+When choosing casings, take note of the pcb version. STL file for P9v1 is limited to short Pro Micros - those with height same as those in micro USB port. Fusion 360 archive file is also shared [here](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p9) for customization and/or revisions.
 
 Drawing files for stacked acrylic casings for version 1&2 are available in [this folder](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p9).
 
