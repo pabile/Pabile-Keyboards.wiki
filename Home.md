@@ -1,4 +1,4 @@
-Welcome to the Pabile Keyboards!
+## Welcome to the Pabile Keyboards!
 
 Pabile Keyboards are programmable mechanical keyboards and macro pads. Most of these keyboards features detachable MX compatible switches (hot swap) and typically comes with rotary encoders - some call these _knobs_ or dials. 
 
@@ -10,14 +10,15 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 
 | Item / Version |                                                              Encoder | Hot swap | RGB Backlight | ALPS Switch Support | Photos | 
 |---|---|---|---|---|---|
-| [P45 keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P45-Keyboard)    | 1   | Yes | Yes | No  |   |
-| [P42 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard)    | 2   | Yes | v2+ | No  |  [Photos](https://photos.app.goo.gl/NcJWtpGZqN76djiB9) |
+| [P45 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P45-Keyboard)    | 1   | Yes | Yes | No  |   |
+| [P42 Keypad](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard)    | 2   | Yes | v2+ | No  |  [Photos](https://photos.app.goo.gl/NcJWtpGZqN76djiB9) |
 | 42-Key Staggered                                                                   | 1   | Yes | No  | No  |   |
 | [P40v1 Staggered](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p40) | No  | No  | No  | Yes |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | P40v3 Staggered                                                                 | No  | Yes | Yes | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | [P40v1 Ortho](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | No  | No  | Yes |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | P40v2 Ortho                                                                     | No  | Yes | No  | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
 | [P40v3 Ortho](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | Yes | Yes | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) |
+| P30 Keypad    | 0   | Yes | Yes | No  |   |
 | [P20v7 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P20-Macropad)  | 4   | Yes | Yes | No  |  [Photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9) |
 | [P20v6 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P20-Macropad)  | 4   | No  | Yes | Yes |  [Photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9) |
 | [P20v5 and below](https://github.com/pabile/Pabile-Keyboards/wiki/P20-Macropad) | 4   | No  | No  | Yes |  [Photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9) |
@@ -25,6 +26,7 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 | [P18 Macropad](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p18)    | 2   | Yes | Yes | No  |  |
 | [P12 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P12-Macropad)    | 3   | Yes | Yes | No  |  [Photos](https://photos.app.goo.gl/p5q8qHEdS5mUjZWX9) |
 | [P9 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P9-Macropad)      | 3   | Yes | Yes | No |  [Photos](https://photos.app.goo.gl/RfAVnaHXKFZtiGJy8) |
+| P6 Macropad    | 0   | Yes | Yes | No  |   |
 | [P2 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P2-Macropad)      | 1   | Yes | Yes | No | [Photos](https://photos.app.goo.gl/MaKPjgtoESiagEt8A) |
 
 [More stacked acrylic casing photos](https://photos.app.goo.gl/xKJEP1JkhWzEbJLE7)
