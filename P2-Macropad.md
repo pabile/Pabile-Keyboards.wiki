@@ -4,7 +4,6 @@ Pabile 2-Key aka _**P2**_ aka _**Pee-Two**_ is a 2-key macro pad. P2 features ho
 <img src="https://github.com/pabile/pee-two/raw/2e16d40bc188a089ef017f76e408057dc2d90b49/img/_DSC8363-sm.jpg" width="600">
 </picture>
 
-
 # Assembly Guide
 
 ## Parts List
@@ -73,4 +72,10 @@ The 3D printed casing in [this link](https://www.thingiverse.com/thing:5142409) 
 
 <picture>
     <img src="https://github.com/pabile/pee-two/blob/main/img/promicro-typec-sm.jpg" width="300">
+</picture>
+
+### **P2 Blade** was released on January 2023. 
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-blade-08.jpg" width="600">
 </picture>
