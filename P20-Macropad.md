@@ -69,10 +69,10 @@ There are at least 24 layouts that can be set for P20v6 PCB. It is important tha
 
 QMK Firmware files [shared here](https://drive.google.com/drive/folders/11YnErqXW6FQpccOG4MnyntGbpcSuCIfS) are VIAL compatible. Use below guide when choosing firmware on your P20:
 <ul>
-<li>**pabile_p20_ver1_vial.hex** - for PCB version 1 </li>
-<li>**pabile_p20_ver2_vial.hex** - for PCB version 2 with mono color LED. Actual PCB version ranges from 2 to 4 (iirc). </li>
-<li>**pabile_p20_ver2_vial_rgb.hex** - for PCB version 2 with RGB LED. Actual PCB version ranges from 5 to 6 (iirc). </li>
-<li>**pabile_p20_ver2_p20v7.hex** - for PCB version 7 </li>
+<li>pabile_p20_ver1_vial.hex - for PCB version 1 </li>
+<li>pabile_p20_ver2_vial.hex - for PCB version 2 with mono color LED. Actual PCB version ranges from 2 to 4 (iirc). </li>
+<li>pabile_p20_ver2_vial_rgb.hex - for PCB version 2 with RGB LED. Actual PCB version ranges from 5 to 6 (iirc). </li>
+<li>pabile_p20_ver2_p20v7.hex - for PCB version 7 </li>
 </ul>
 
 
