@@ -12,8 +12,8 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 |---|---|---|---|---|---|---|
 | [P45 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P45-Keyboard)    | 1   | Yes | Yes | No  | [Photos](https://photos.app.goo.gl/VNbTBTBJWnnbAinH7)  | Pro Micro |
 | [P42 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard)    | 2   | Yes | v2+ | No  | [Photos](https://photos.app.goo.gl/NcJWtpGZqN76djiB9) | Pro Micro / Feather 32U4 |
-| 42-Key Staggered                                                                | 1   | Yes | No  | No  |   | Atmega32U4 |
-| [43-Key Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P43-Keyboard) | No  | Yes | Yes | No  | [Photos](https://photos.app.goo.gl/vbUMdj54KEcmAFvv6)  | RP2040 Pico |
+| P42 Staggered                                                                | 1   | Yes | No  | No  |   | Atmega32U4 |
+| [P43 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P43-Keyboard) | No  | Yes | Yes | No  | [Photos](https://photos.app.goo.gl/vbUMdj54KEcmAFvv6)  | RP2040 Pico |
 | [P40v1 Staggered](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p40) | No  | No  | No  | Yes | [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
 | P40v3 Staggered                                                                 | No  | Yes | Yes | No  | [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
 | [P40v1 Ortho](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | No  | No  | Yes | [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
