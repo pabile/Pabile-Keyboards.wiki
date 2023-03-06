@@ -7,3 +7,7 @@ P43 is our first RP2040 powered keyboard. Housing a RP2040 Pico clone, it featur
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p43-002-sm.jpg" width="600">
 </picture>
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p43-kle.jpg" width="600">
+</picture>
