@@ -8,9 +8,6 @@
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p43-002-sm.jpg" width="600">
 </picture>
 
-Keyboard Maintainer: Pabile
-Hardware Supported: RP2040 Pico (clone)
-Hardware Availability: Barebones kit Starter Kit
 
 ### Features
 <ul>
@@ -23,3 +20,4 @@ Hardware Availability: Barebones kit Starter Kit
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p43-kle.jpg" width="600">
 </picture>
+ 
