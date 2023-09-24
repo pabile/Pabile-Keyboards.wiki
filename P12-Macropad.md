@@ -1,4 +1,4 @@
-This 12-key macro pad is a 4x3 grid productivity tool best paired with a 40% keyboard. The PCB is built for: up to 12 MX hot swap sockets; up to 3 EC11 encoders; and, was designed to accommodate at least 17 layout options - [see photos](https://photos.app.goo.gl/p5q8qHEdS5mUjZWX9).
+This 12-key macro pad is a 4x3 grid productivity tool best paired with a 40% keyboard. The PCB is built for: up to 12 MX hot swap sockets; up to 3 EC11 encoders; and, at least 17 possible layout options - [see photos](https://photos.app.goo.gl/p5q8qHEdS5mUjZWX9).
 
 ### Version 1
 Uses Pro Micro microcontroller.
