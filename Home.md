@@ -40,7 +40,7 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 
 ## Online stores
 
-[fb.com/pabilekeyboards/shop](https://fb.com/pabilekeyboards/shop) 
+[etsy.com](https://pabilekeyboards.etsy.com) 
 
 [lazada.com.ph](https://lazada.com.ph/pabile) 
 
@@ -50,4 +50,4 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 
 The [P42](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard) was designed to accommodate **any** of the two micro controllers - **Pro Micro** or **Adafruit Feather 32u4 Bluefruit LE**. Using **Adafruit Feather 32u4 Bluefruit LE** instead of Pro Micro will give P42 wireless connection through BLE. Test, configurations and modifications can be found [here](https://pabileonline.blogspot.com/2020/10/my-experience-with-adafruit-feather.html).
 
-Bluetooth LE option also can be achieved by replacing the Pro Micro with [NRFMICRO](https://github.com/joric/nrfmicro) or [similar products](https://github.com/joric/nrfmicro/wiki/Alternatives). Most keyboards and macro pads on this page were tested with NRFMICRO. Aside from additional hardware, hardcoding is required to compile and change configuration of each key. Shared in [this folder](https://github.com/pabile/Pabile-Keyboards/tree/main/zmk/app/boards/shields) are those I recently tested with NRFMICRO. 
+Bluetooth LE option also can be achieved by replacing the Pro Micro with [NRFMICRO](https://github.com/joric/nrfmicro) or [similar products](https://github.com/joric/nrfmicro/wiki/Alternatives). Most keyboards and macro pads on this page were tested with NRFMICRO. Aside from additional hardware, hardcoding is required to compile and change configuration of each key. Shared in [this folder](https://github.com/pabile/Pabile-Keyboards/tree/main/zmk/app/boards/shields) are those compiled for NRFMICRO. 
