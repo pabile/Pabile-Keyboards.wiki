@@ -10,7 +10,10 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 
 | Item / Version |                                                              Encoder | MX Hotswap | RGB |  Photos | Controller |
 |---|---|---|---|---|---|
+| P60 Keyboard  | Up to 1   | Yes | Yes |    | RP2040 Pico |
+| P48 Keyboard  | Up to 1   | Yes | Yes |    | RP2040 Pico |
 | [P45 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P45-Keyboard)    | 1   | Yes | Yes |  [Photos](https://photos.app.goo.gl/VNbTBTBJWnnbAinH7)  | Pro Micro |
+| P45v2 Keyboard    | 1   | Yes | Yes |    | RP2040 Zero |
 | [P42 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard)    | Up to 2   | Yes | v2+ |  [Photos](https://photos.app.goo.gl/NcJWtpGZqN76djiB9) | Pro Micro / Feather 32U4 |
 | P42 Staggered                                                                | Up to 1   | Yes | No  |    | Atmega32U4 |
 | [P43 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P43-Keyboard) | No  | Yes | Yes |  [Photos](https://photos.app.goo.gl/vbUMdj54KEcmAFvv6)  | RP2040 Pico |
@@ -19,6 +22,7 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 | [P40v1 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | No  | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
 | P40v2 Ortholinear                                                               | No  | Yes | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
 | [P40v3 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | Yes | Yes |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
+| [P40v4 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | Yes | Yes |   | RP2040 Pico |
 | P38 Keypad    | 2   | Yes | Yes |  | RP2040 Zero |
 | P37 Keypad    | No   | Yes | Yes |  | RP2040 Zero |
 | P30v2 Keypad    | No   | Yes | Yes |  | RP2040 Zero |
@@ -30,9 +34,11 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 | [P20v1](https://github.com/pabile/Pabile-Keyboards/wiki/P20-Macropad)           | 2   | No  | No  |  [Photos](https://photos.app.goo.gl/ApguJkpue5pcLiNa9) | Pro Micro |
 | [P18 Macropad](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p18)    | 2   | Yes | Yes |   | Pro Micro |
 | [P12 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P12-Macropad)    | Up to 3   | Yes | Yes |  [Photos](https://photos.app.goo.gl/p5q8qHEdS5mUjZWX9) | Pro Micro |
+| P12v2 Macropad   | Up to 3   | Yes | Yes |   | RP2040 Pico |
 | [P9 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P9-Macropad)      | Up to 3   | Yes | Yes |  [Photos](https://photos.app.goo.gl/RfAVnaHXKFZtiGJy8) | Pro Micro |
 | P6 Macropad    | Up to 3   | Yes | Yes |  [Photos](https://photos.app.goo.gl/Ykhp94uJLqxe7Byx8) | Pro Micro |
 | [P2 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P2-Macropad)      | Up to 1   | Yes | Yes |  [Photos](https://photos.app.goo.gl/MaKPjgtoESiagEt8A) | Pro Micro |
+| P1 | 1   | NA | NA |  | Pro Micro |
 
 
 
@@ -45,6 +51,8 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 [lazada.com.ph](https://lazada.com.ph/pabile) 
 
 [shopee.ph](https://shopee.ph/pabilekeyboards) 
+
+[facebook.com](https://fb.com/pabilekeyboards) 
 
 ## Wireless
 
