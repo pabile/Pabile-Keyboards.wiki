@@ -1,5 +1,7 @@
 Pabile 60-Key is a 5x12 grid ortholinear keyboard powered by RP2040 Pico microcontroller.
 
+![p60](https://github.com/pabile/Pabile-Keyboards/blob/main/img/p60-004.jpg)
+
 ## Layouts Supported
 
 ![kle](https://github.com/pabile/Pabile-Keyboards/blob/main/img/p60-layout.jpg)
@@ -19,6 +21,12 @@ Pabile 60-Key is a 5x12 grid ortholinear keyboard powered by RP2040 Pico microco
 | EC11 Rotary Encoder | Up to 1 ea     | 6mm shaft with knob |
 | MX Keycaps | Up to 60 ea     |  |
 | Stabilizer 2u | Up to 2 ea     | optional |
+
+#PCB 
+
+![p60 pcb top](https://github.com/pabile/Pabile-Keyboards/blob/main/img/P60OS_PCB_top.png)
+
+![p60 pcb bottom](https://github.com/pabile/Pabile-Keyboards/blob/main/img/P60OS_PCB_bottom.png)
 
 
 ## Casing
