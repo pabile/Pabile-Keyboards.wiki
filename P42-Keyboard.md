@@ -52,3 +52,8 @@ Stacked acrylic drawing files are found in this [folder](https://github.com/pabi
 </picture>
 
 Use [p42-rev1-00-06.dxf](https://github.com/pabile/Pabile-Keyboards/blob/main/_casings/p42/stacked-acrylic/p42-rev1-00-06.dxf) to achieve hidden bolt design like those in above photo. The two plates are glued together with the bolts sunk/flushed. 
+
+
+### PCB Notes
+
+**P42v3a** - BAT+ is connected to VCC. Controller RAW is null. &ext_power EP_TOG will not work, use physical power switch. **v5C-4523** - (unreleased) corrects this issue.
