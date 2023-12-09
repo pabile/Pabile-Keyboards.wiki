@@ -56,4 +56,4 @@ Use [p42-rev1-00-06.dxf](https://github.com/pabile/Pabile-Keyboards/blob/main/_c
 
 ### PCB Notes
 
-**P42v3a** - BAT+ is connected to VCC. Controller RAW is null. &ext_power EP_TOG will not work, use physical power switch. **v5C-4523** - (unreleased) corrects this issue.
+**P42v3a** - BAT+ is connected to VCC. Controller RAW is null. &ext_power EP_TOG will not work, use physical power switch. **v5** have LED VCC connected on RAW. **v5C-4523** - (unreleased) corrects this issue - option to choose from RAW or VCC via jumpers.
