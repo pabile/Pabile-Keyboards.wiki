@@ -4,14 +4,15 @@ Pabile 42-Key or _**P42**_ is a 4x10 grid ortholinear keyboard with two rotary e
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p42-stackedacrylic.jpg" width="600">
 </picture>
 
-PCB version 5 supports 2U Space. 
+### P45v5
+PCB version 5 supports 2U Space. RAW is connected to LED VCC via jumper. On/Off switch is connected to GND and B-.
 
 <picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p42-pcb-top.png" width="600">
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/PCB_P42v5_2023-12-17_Top.png" width="600">
 </picture>
 
 <picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p42-pcb-bottom.png" width="600">
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/PCB_P42v5_2023-12-17_Bottom.png" width="600">
 </picture>
 
 # Assembly Guide 
