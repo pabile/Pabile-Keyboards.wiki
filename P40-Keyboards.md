@@ -54,10 +54,12 @@ Pro Micro is oriented as shown below (bottom of PCB facing bottom of Pro Micro):
 | 40  | Kailh CPG151101S11 or compatible sockets |
 | 40  | SK6812 Mini-E RGB LED (older version uses WS2128B) |
 | 1   | (optional) 2u PCB Mount Stabilizer |
+| 1   | (optional for v3c) [power slide switch](https://www.chinadaier.com/power-slide-switch/) |
+| 1   | (optional for v3c) 502248 500mAh LiPo battery |
 
 ### Preparations
 
-As shown in image below, six pin headers needs to be pushed from its holder as not to hinder with the MX switches. There should be no exposed pins and just enough solder should be applied.
+As shown in image below, six pin headers needs to be pushed from its holder as not to hinder with the MX switches. There should be no exposed pins and just enough solder should be applied - else, switches will not seat properly.
 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-pcb-01.jpg" width="600">
