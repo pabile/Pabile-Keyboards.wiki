@@ -42,6 +42,12 @@ Pro Micro is oriented as shown below (bottom of PCB facing bottom of Pro Micro):
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-stag-0.01.jpg" width="600">
 </picture>
 
+Image below shows a battery connected on P40v3c PCB. 
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40v3c-battery-connection-s.jpg" width="600">
+</picture>
+
 ## For P40 Ortholinear
 
 ### Parts List
@@ -64,7 +70,6 @@ As shown in image below, six pin headers needs to be pushed from its holder as n
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-pcb-01.jpg" width="600">
 </picture>
-
 
 # Casing
 
