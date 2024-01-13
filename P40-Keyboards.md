@@ -42,12 +42,6 @@ Pro Micro is oriented as shown below (bottom of PCB facing bottom of Pro Micro):
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-stag-0.01.jpg" width="600">
 </picture>
 
-Image below shows a battery connected on P40v3c PCB. 
-
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40v3c-battery-connection-s.jpg" width="600">
-</picture>
-
 ## For P40 Ortholinear
 
 ### Parts List
@@ -63,12 +57,18 @@ Image below shows a battery connected on P40v3c PCB.
 | 1   | (optional for v3c) [power slide switch](https://www.chinadaier.com/power-slide-switch/) |
 | 1   | (optional for v3c) 502248 500mAh LiPo battery |
 
-### Preparations
+### Notes
 
 As shown in image below, six pin headers needs to be pushed from its holder as not to hinder with the MX switches. There should be no exposed pins and just enough solder should be applied - else, switches will not seat properly.
 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-pcb-01.jpg" width="600">
+</picture>
+
+Image below shows a battery connected on P40v3c PCB. 
+
+<picture>
+<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40v3c-battery-connection-s.jpg" width="600">
 </picture>
 
 # Casing
