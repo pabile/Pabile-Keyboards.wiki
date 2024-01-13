@@ -77,4 +77,4 @@ Old staggered version may use [this](https://www.thingiverse.com/thing:4064740).
 
 [This stacked acrylic](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p40/ortho/p40v3) casing is designed for ortholinear variant with hotswap sockets. M2 bolts and stand offs are required.
 
-[This](https://www.thingiverse.com/thing:4506900) casing can be printed and are compatible with versions 1 to 3 as long as the short Pro Micros are installed (does not protrude off the PCB).
+[This](https://www.thingiverse.com/thing:4506900) casing can be printed and are compatible with versions 1 to 3 as long as Pro Micros installed are short (does not protrude off the PCB).
