@@ -21,3 +21,5 @@ Top plates are built into the stacked acrylic casing.
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p37-011.jpg" width="500">
 </picture>
+
+3D design files are also available for alternative casings: [https://cults3d.com/:1743785](https://cults3d.com/:1743785)
