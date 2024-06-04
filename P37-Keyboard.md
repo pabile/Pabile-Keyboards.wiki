@@ -4,6 +4,8 @@
 
 Pabile 37-Key, P37, is a sub-40%  keyboard inspired by tominabox1 and whydobearsxplod's QAZ. The P37's PCB was designed for Waveshare's RP2040 Zero microcontroller, hot swap MX switch sockets and SK6812 per key backlight. 
 
+Pre-compiled firmware can be found [here](https://github.com/pabile/Pabile-Keyboards/blob/main/firmware_precompiled/vial/pabile_p37_vial.uf2). QMK (Vial fork) configurations can be found [here](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile/p37).
+
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p37-zero-s.jpg" width="500">
 </picture>
