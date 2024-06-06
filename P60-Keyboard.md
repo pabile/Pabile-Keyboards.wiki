@@ -50,12 +50,11 @@ Orientation of RGB LEDs rotates per (physical) row - white dot is the GND marker
 
 ## Firmware
 
-* [Pre-compiled VIAL comptible firmware](https://github.com/pabile/Pabile-Keyboards/tree/main/firmware_precompiled/vial)
+* [Pre-compiled VIAL compatible firmware](https://github.com/pabile/Pabile-Keyboards/tree/main/firmware_precompiled/vial)
 * [QMK configuration files](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile/p60)
 
 ## Hardware Availability
 
 * [etsy uk](https://pabilekeyboards.etsy.com/)
+* [etsy ph](https://pabilekeyboardsph.etsy.com/)
 * [fb.com/pabilekeyboards/shop](https://fb.com/pabilekeyboards/shop) 
-* [lazada.com.ph](https://lazada.com.ph/pabile) 
-* [shopee.ph](https://shopee.ph/pabilekeyboards) 
