@@ -22,7 +22,7 @@ Pabile 60-Key is a 5x12 grid ortholinear keyboard powered by RP2040 Pico microco
 | MX Keycaps | Up to 60 ea     |  |
 | Stabilizer 2u | Up to 2 ea     | optional |
 
-#PCB 
+## PCB 
 
 ![p60 pcb top](https://github.com/pabile/Pabile-Keyboards/blob/main/img/P60OS_PCB_top.png)
 
