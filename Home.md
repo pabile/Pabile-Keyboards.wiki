@@ -6,7 +6,7 @@ Assigning function on each key and/or encoder can easily be done using [VIAL](ht
 
 To unlock even more functionality, hardcoding can be done by compiling your custom firmware with [QMK Firmware](https://docs.qmk.fm/) guided by these [configurations](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile). 
 
-# Keyboards and Macro Pads
+## Keyboards and Macro Pads
 
 | Item / Version |                                                              Encoder | MX Hotswap | RGB |       | Controller |
 |---|---|---|---|---|---|
