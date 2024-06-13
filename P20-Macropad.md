@@ -4,10 +4,14 @@ Pabile 20-key or _**P20**_ was initially designed for ALPS switches and rotary e
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p20v1-000.jpg" width="600">
 </picture>
 
+P17 was released together with P20v8 version. Both uses RP2040 Pico micro-controller. A supposedly minor adjustment on P20v8iii went chaotic that a separate configuration is needed to make a firmware fully functional. Take note of version numbers at back of PCB when choosing firmware - P20v8 is not interchangeable with P20v8iii and vice versa.
+
 As of 20221026, _**ver6**_ and _**ver7**_ are available and out in the market. _**ver6**_ PCBs supports multiple layouts but will require switches to be soldered. _**ver7**_ on the other hand, have limited layout options but supports hot swap switches. [More photos here](https://photos.app.goo.gl/ApguJkpue5pcLiNa9).
 
 | Version | Encoder | Hot swap | RGB Backlight | ALPS Switch Support | Layout |
 |---|---|---|---|---|---|
+| P17     | Up to 4 | Yes      | Yes           | No  | Fixed Numpad |
+| P20v8   | Up to 4 | Yes      | Yes           | No  | Fixed Grid |
 | P20v7   | At least 1, up to 4 | Yes      | Yes           | No  | Fixed |
 | P20v6   | Up to 4             | No        | Yes           | Yes | Grid / Numpad |
 | P20v5   | Up to 4             | No      | No            | Yes |  Grid / Numpad |
