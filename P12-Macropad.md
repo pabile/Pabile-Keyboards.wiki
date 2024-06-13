@@ -14,14 +14,10 @@ STL files for 3D printed casing like shown below can be found [here](https://www
 </picture>
 
 ### Version 2 
-P12v2 moved to RP2040 Pico micro controller for more power and space. Other changes are: PCB and top plate colors were changed to Purple; pin labels on each switch; diodes were removed; option to remove LED behind encoders; 2u zero-key is still supported. P12v2 still looks almost the same from the outside as v1 except for: USB port position; PCB mounting holes.
+
+P12v2 now uses the RP2040 Pico microcontroller for better performance and space efficiency. It also has a new purple PCB, pin labels for switches, no diodes, and an option to skip the LED behind encoders. Users can still use 2u zero-keys.
 
 <picture>
 <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p12v2-000-250.jpg" width="250">
 </picture>
 
-P12v2 will be released with layer indicators built on its firmware. The LEDs under each key shown below will lit as bright White when its corresponding layer is active. Layers not mentioned below will have no layer indicators. Built LED on the Pico (back of P12v2) will light up if Num Lock is ON.
-
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p12v2_layer_indicator_loc.jpg" width="250">
-</picture>
