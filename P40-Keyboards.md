@@ -73,14 +73,15 @@ Ortholinear version
 * [PCB Ver 1 Gerber Files](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/Gerber_PCB_P40v1_Ortho_2220.zip) 
 * [PCB Ver 1 QMK Keyboard Folder](https://github.com/qmk/qmk_firmware/tree/master/keyboards/pabile/p40_ortho) 
  
-* PCB Ver 2 Schematics 
-* PCB Ver 2 Gerber Files
+* [PCB Ver 2 Schematics](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/p40o_v2/Schematic_P40-Ver2.pdf) 
+* [PCB Ver 2 Gerber Files](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/p40o_v2/Gerber_P40-Ver2_PCB_P40-Ver2i.zip) 
+* [PCB Ver 2 BOM](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/p40o_v2/BOM_P40-Ver2.csv) 
  
-* PCB Ver 3 Schematics 
-* PCB Ver 3 Casing 3D Model (STL) 
-* PCB Ver 3 Casing drawing for stacked acrylic 
+* [PCB Ver 3 Schematics](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/Schematic_P40_Ortho-v3.pdf) 
+* [PCB Ver 3 Casing 3D Model (STL/f3D)](https://cults3d.com/:1645979) 
+* [PCB Ver 3 Casing drawing for stacked acrylic](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p40/ortho/p40v3) 
  
-* PCB Ver 4 Schematics (Common with P48) 
+* [PCB Ver 4 Schematics (Common with P48)](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/Schematic_7x7-Matrix-Rev1.pdf) 
 * PCB Ver 4 Gerber Files
 * PCB Ver 4 Casing 3D Model (STL)
 * PCB Ver 4 Casing drawing for stacked acrylic
