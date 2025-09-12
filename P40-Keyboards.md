@@ -1,80 +1,86 @@
-There are two variants of the Pabile 40-Key or _**P40**_ keyboards. P40 started with a staggered 4x10 grid also intended to be used with ALPS switches. This is the keyboard that made it to [QMK's configurator](https://config.qmk.fm/#/pabile/p40/LAYOUT_ortho_4x10). This is the version that is [shared here](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p40). 
+# Pabile 40-key keyboard 
 
-The second variant is in ortholinear. The most recent version of P40 Ortho support hot swap (north facing) switches and per key RGB backlights. Support for ALPS switches were dropped in this version. 
+The Pabile P40 is a compact, 40-key custom keyboard platform designed for hobbyists and keyboard enthusiasts. It comes in two layout options: staggered and ortholinear, providing flexibility in typing style and form factor. The P40 has gone through multiple hardware revisions, with continuous improvements in features and ease of assembly. 
 
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-005.jpg" width="600">
-</picture>
+## P40 Staggered 
 
-Photo of the bottom PCB with all components installed.
+The P40 Staggered features a 4×10 staggered key layout, offering a compact yet familiar typing experience. It is built around a custom PCB designed for MX-compatible switches and powered by a Pro Micro microcontroller. 
 
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-pcb-00.jpg" width="600">
-</picture>
+* Top Plate: Stainless steel for structural rigidity
+* Bottom Enclosure: 3D-printed to allow rapid prototyping and design iteration
+	
+![p40 staggered](https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-001.jpg)
 
-Another release is a hotswap version of staggered P40. This shares pin outs with the most recent release of P40 with SK6812 LEDs, P40v3.
+## P40 Ortholinear 
 
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-stag-05.jpg" width="600">
-</picture>
+### Version 1 
+The first P40 Ortho PCB was designed with flexibility in mind: 
+
+* Compatible with MX and ALPS-style switches
+* Dedicated pads for 3mm LEDs, enabling optional per-key backlighting
+* Powered by a Pro Micro microcontroller, fully compatible with custom firmware such as QMK
+* Optional 2U spacebar support with stabilizer mounts for a MIT-style layout
+
+![p40 with alps](https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-002.jpg)
+
+### Version 2 (Unreleased) 
+
+This version introduced several experimental features and was primarily used as a development platform. It was never publicly released. Key changes: 
+
+* Onboard ATmega32U4 microcontroller (no external controller required)
+* Footprints for hotswap MX switch sockets
+* Support for up to four EC11 rotary encoders
+* Backlight support removed to simplify routing and reduce complexity
+* Four breakout pins for RGB lighting or other external add-ons
+
+![atmega32u4](https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-003.png) 
+
+![up to 4 rotary encoders](https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-004.png)
+
+### Version 3 
+
+Version 3 reverted to the Pro Micro footprint, allowing support for both standard Pro Micro controllers and NRF52840-based development boards for wireless functionality. 
+
+Notable changes include: 
+* Per-key RGB backlighting using SK6812 LEDs
+* Mounting holes for hotswap MX switch sockets
+* Provisions for a power switch and battery connections
+* North-facing switch orientation for improved LED illumination and keycap compatibility
+
+![p40 ortho](https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-005.jpg)
+
+### Version 4
+Version 4 updated the design to use the RP2040 microcontroller in a Raspberry Pi Pico footprint, providing greater processing power and flexibility for advanced firmware features. Aside from this controller change, all other features remain identical to Version 3.
 
 
-# Assembly Guide
+### Resources
+#### Assembly guides: 
+* [Pre-assembly guide](https://sites.google.com/site/pabile/pre-assembly-guide)
+* [Assembly guide for P40 Staggered](https://pabileonline.blogspot.com/2020/02/p40s-v2.html)
+* [Assembly guide for P40 Ver 2](https://pabileonline.blogspot.com/2020/11/p40ortho-assembly-guide.html)
 
-## For P40 Staggered (old)
+Staggered version 
 
-### Parts List
+* [Schematics](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/Schematic_P40-Ver2_2021-06-15.pdf)
+* [PCB Gerber Files](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/Gerber_P40%20Stag%20PCB_V2%20Final.zip)
+* [Top Plate Gerber Files](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/Gerber_P40%20Stag_Top_Plate.zip) 
+* [Casing 3D Model (STL)](https://cults3d.com/en/3d-model/gadget/4x10-staggered-mechanical-keyboard-v2)
+* [QMK Keyboard Folder](https://github.com/qmk/qmk_firmware/tree/master/keyboards/pabile/p40)
+* [Pre-compiled QMK Firmware](https://github.com/pabile/Pabile-Keyboards/tree/main/firmware_precompiled) 
 
-| Qty | Description |
-|-----|-------------|
-| 1   | P40 PCB |
-| 1   | P40 Top Plate |
-| 1   | Pro Micro with pin headers |
-| 40  | 1N4148 Diodes THT |
-| 40  | MX or Alps compatible switches |
-| 40  | (optional) 3mm LEDs |
-
-### Soldering
-
-Pro Micro is oriented as shown below (bottom of PCB facing bottom of Pro Micro):
-
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-stag-0.01.jpg" width="600">
-</picture>
-
-## For P40 Ortholinear
-
-### Parts List
-
-| Qty | Description |
-|-----|-------------|
-| 1   | P40 PCB |
-| 1   | Pro Micro with pin headers |
-| 40  | 1N4148 SOD-123 Diodes | 
-| 40  | Kailh CPG151101S11 or compatible sockets |
-| 40  | SK6812 Mini-E RGB LED (older version uses WS2128B) |
-| 1   | (optional) 2u PCB Mount Stabilizer |
-| 1   | (optional for v3c) [power slide switch](https://www.chinadaier.com/power-slide-switch/) |
-| 1   | (optional for v3c) 502248 500mAh LiPo battery |
-
-### Notes
-
-As shown in image below, six pin headers needs to be pushed from its holder as not to hinder with the MX switches. There should be no exposed pins and just enough solder should be applied - else, switches will not seat properly.
-
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40-ortho-pcb-01.jpg" width="600">
-</picture>
-
-Image below shows a battery connected on P40v3c PCB. 
-
-<picture>
-<img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p40v3c-battery-connection-s.jpg" width="600">
-</picture>
-
-# Casing
-
-Old staggered version may use [this](https://www.thingiverse.com/thing:4064740). [This stacked acrylic casing](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p40/stag%20p40sv2) is designed for later version with hotswap sockets.
-
-[This stacked acrylic](https://github.com/pabile/Pabile-Keyboards/tree/main/_casings/p40/ortho/p40v3) casing is designed for ortholinear variant with hotswap sockets. M2 bolts and stand offs are required.
-
-[This](https://www.thingiverse.com/thing:4506900) casing can be printed and are compatible with versions 1 to 3 as long as Pro Micros installed are short (does not protrude off the PCB).
+Ortholinear version 
+ 
+* [PCB Ver 1 Gerber Files](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/p40/Gerber_PCB_P40v1_Ortho_2220.zip) 
+* [PCB Ver 1 QMK Keyboard Folder](https://github.com/qmk/qmk_firmware/tree/master/keyboards/pabile/p40_ortho) 
+ 
+* PCB Ver 2 Schematics 
+* PCB Ver 2 Gerber Files
+ 
+* PCB Ver 3 Schematics 
+* PCB Ver 3 Casing 3D Model (STL) 
+* PCB Ver 3 Casing drawing for stacked acrylic 
+ 
+* PCB Ver 4 Schematics (Common with P48) 
+* PCB Ver 4 Gerber Files
+* PCB Ver 4 Casing 3D Model (STL)
+* PCB Ver 4 Casing drawing for stacked acrylic
