@@ -11,10 +11,6 @@ It is designed to verify stabilizer fit, alignment, and smoothness before final 
 
 ## Checklist to build a Macro Pad
 * 1x Stabilizer Test Pad PCB
-* 4x M2x6mm bolt
-* 4x M2x4mm bolt
-* 4x M2x8mm stand-off
-* Rubber bumpons
  
 * 6x Kailh CPG151101S or compatible socket
 * 6x SK6812-mini-e LED
@@ -25,13 +21,17 @@ It is designed to verify stabilizer fit, alignment, and smoothness before final 
 * Set of compatible keycaps
  
 * Casing set 
-    * Bottom cover: 3MM acrylic sheet; M2 bolt and stand off set (4x each)
-    * 3D Printed Casing: 4x M2x6mm self tapping screw
+    * Bottom cover: 3MM acrylic sheet 
+        * 4x M2x6mm bolt
+        * 4x M2x4mm bolt
+        * 4x M2x8mm stand-off
+        * Rubber bumpons
+     * 3D Printed Casing
+        * 4x M2x6mm self tapping screw
 
+
+## Resources
  
-
-## PCB
-
 ![top](https://github.com/pabile/Pabile-Keyboards/blob/main/img/stp_top.png)
  
 ![bottom](https://github.com/pabile/Pabile-Keyboards/blob/main/img/stp_bottom.png)
@@ -39,8 +39,7 @@ It is designed to verify stabilizer fit, alignment, and smoothness before final 
 ![LED GND orientation](https://github.com/pabile/Pabile-Keyboards/blob/main/img/stp-gnd-loc.png)
  
 ![keycap size guide](https://github.com/pabile/Pabile-Keyboards/blob/main/img/stp-keycap-guide.jpg)
-
-## Resources
+ 
 * [Pre-Assembly Guide](https://sites.google.com/site/pabile/pre-assembly-guide) 
 * [PCB Schematics](https://github.com/pabile/Pabile-Keyboards/blob/main/pcb/stp/Schematic_Stabilizer-Tester-Pad.pdf) 
 * [QMK-Vial Configuration Files](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile/stp)
