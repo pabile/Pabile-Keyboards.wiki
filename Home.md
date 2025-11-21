@@ -1,10 +1,17 @@
-## Welcome to the Pabile Keyboards!
+## Pabile Keyboards!
 
-Pabile Keyboards are programmable mechanical keyboards and macro pads. Most of these keyboards features detachable MX compatible switches (hot swap) and typically comes with rotary encoders - some call these _knobs_ or dials. 
+Pabile Keyboards are fully programmable mechanical keyboards and macropads designed for high configurability and modularity. Most units support hot-swappable MX-compatible switches and integrate one or more rotary encoders for additional control.
 
-Assigning function on each key and/or encoder can easily be done using [VIAL](https://get.vial.today/)'s GUI configurator. Each key is not limited to one function but can be a combination of functions, called macro. Get more information on the Vial GUI and its capabilities through its [manual.](https://get.vial.today/manual/) 
+Pabile Keyboards takes advantage of the open-source keyboard firmwares, primarily Vial-QMK and ZMK.
 
-To unlock even more functionality, hardcoding can be done by compiling your custom firmware with [QMK Firmware](https://docs.qmk.fm/) guided by these [configurations](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile). 
+Vial-QMK provides the most user-friendly configuration workflow through the Vial GUI, enabling real-time keymap editing, macro definition, layer management, and other advanced features without requiring firmware reflashing. Comprehensive functionality is described in the [Vial manual](https://get.vial.today/manual/).
+
+ZMK Firmware enables Bluetooth LE connectivity. Although its GUI configuration tools are still in early development, they already support essential keymap customization and are suitable for typical wireless workflows.
+
+For firmware-level customization or extended feature development, users may compile custom builds using (Vial-)QMK Firmware, referencing [these board definitions and keymaps](https://github.com/pabile/Pabile-Keyboards/tree/main/qmk_firmware/keyboards/pabile). For wireless operation, ZMK-compatible shields and configuration files are available in this [ZMK repository](https://github.com/pabile/Pabile-Keyboards/tree/main/zmk/app/boards/shields).
+
+All Pabile Keyboards are designed and assembled in the Philippines.
+
 
 ## Keyboards and Macro Pads
 
@@ -40,6 +47,8 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 | P6 Macropad    | Up to 3   | Yes | Yes |  [Photos](https://photos.app.goo.gl/Ykhp94uJLqxe7Byx8) | Pro Micro |
 | [P2 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P2-Macropad)      | Up to 1   | Yes | Yes |  [Photos](https://photos.app.goo.gl/MaKPjgtoESiagEt8A) | Pro Micro |
 | P1 | 1   | NA | NA |  | Pro Micro |
+| [STP](https://github.com/pabile/Pabile-Keyboards/wiki/Stabilizer-Test-Pad) | No   | Yes | Yes |  | Pro Micro |
+| OHK | No   | Yes | Yes |  | Pro Micro |
 
 
 
@@ -47,16 +56,8 @@ To unlock even more functionality, hardcoding can be done by compiling your cust
 
 ## Online stores
 
-[etsy UK](https://pabilekeyboards.etsy.com) 
-
-[etsy PH](https://pabilekeyboardsph.etsy.com) 
-
-[lazada.com.ph](https://lazada.com.ph/pabile) 
-
 [facebook.com](https://fb.com/pabilekeyboards) 
-
-## Wireless
-
-The [P42](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard) was designed to accommodate **any** of the two micro controllers - **Pro Micro** or **Adafruit Feather 32u4 Bluefruit LE**. Using **Adafruit Feather 32u4 Bluefruit LE** instead of Pro Micro will give P42 wireless connection through BLE. Test, configurations and modifications can be found [here](https://pabileonline.blogspot.com/2020/10/my-experience-with-adafruit-feather.html).
-
-Bluetooth LE option also can be achieved by replacing the Pro Micro with [NRFMICRO](https://github.com/joric/nrfmicro) or [similar products](https://github.com/joric/nrfmicro/wiki/Alternatives). Aside from additional hardware, hardcoding is required to compile and change configuration of each key. Shared in [this folder](https://github.com/pabile/Pabile-Keyboards/tree/main/zmk/app/boards/shields) are those compiled for NRFMICRO and nice!nano. 
+ 
+[etsy PH](https://pabilekeyboardsph.etsy.com) 
+ 
+[shopee.ph](https://shopee.ph/pabilekeyboards) 
