@@ -27,11 +27,12 @@ All Pabile Keyboards are designed and assembled in the Philippines.
 | [P40v1 Staggered](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p40) | No  | No  | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
 | P40v3 Staggered                                                                 | No  | Yes | Yes |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
 | [P40v1 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | No  | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
-| P40v2 Ortholinear                                                               | No  | Yes | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
+| P40v2 Ortholinear                                                               | No  | Yes | No  |   | Atmega32U4 |
 | [P40v3 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | Yes | Yes |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
 | [P40v4 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P40-Keyboards)    | No  | Yes | Yes |   | RP2040 Pico |
 | [P38v2 Keypad](https://pabileonline.blogspot.com/2023/12/38-key-unibody-split-keyboard.html)    | 2   | Yes | Yes |  | Pro Micro |
 | [P38 Keypad](https://pabileonline.blogspot.com/2023/12/38-key-unibody-split-keyboard.html)    | 2   | Yes | Yes |  | RP2040 Zero |
+| P37v2 Keypad    | No   | Yes | Yes |  | Pro Micro |
 | [P37 Keypad](https://github.com/pabile/Pabile-Keyboards/wiki/P37-Keyboard)    | No   | Yes | Yes |  | RP2040 Zero |
 | [P30v2 Keypad](https://github.com/pabile/Pabile-Keyboards/wiki/P30-Keypad)    | No   | Yes | Yes |  | RP2040 Zero |
 | [P30 Keypad](https://github.com/pabile/Pabile-Keyboards/wiki/P30-Keypad)    | No   | Yes | Yes |  [Photos](https://photos.app.goo.gl/R3ZBRCTeHRMkTe2N9)  | Pro Micro |
