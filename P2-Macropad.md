@@ -11,7 +11,7 @@ Pabile 2-Key aka _**P2**_ aka _**Pee-Two**_ is a 2-key macro pad. P2 features ho
 ## Parts List
 | Qty | Description |
 | --- | ----------- |
-| 1   | [P2 PCB](https://github.com/pabile/pee-two/tree/main/pcb) |
+| 1   | [P2 PCB](https://github.com/pabile/pee-two/tree/main/pcb) / [Schematics](https://github.com/pabile/pee-two/blob/main/pcb/Schematic_P2%20Pee-Two_W42Y21.pdf) |
 | 1   | Pro Micro with pin headers   |
 | 2   | Kailh CPG151101S11 or compatible sockets |
 | up to 1   | EC11 Rotary Encoder with knob |
@@ -36,7 +36,7 @@ Cut the pin header provided with the Pro Micro to 3 with each header having 4 pi
 
 To test Pro Micro, flashing this [pre-compiled firmware](https://github.com/pabile/Pabile-Keyboards/blob/main/firmware_precompiled/vial/pabile_p2_vial.hex). Short either of these pins: D3 and D7; or D2 and D7 - these should register as numbers 1 and 2.
 
-Ground pin for the RGB LED is located at the top right most pin when looking at the bottom of PCB. 
+Ground pin for the RGB LED is located at the top right most pin when looking at the bottom of PCB. [Schematics](https://github.com/pabile/pee-two/blob/main/pcb/Schematic_P2%20Pee-Two_W42Y21.pdf)
 
 <picture>
     <img src="https://github.com/pabile/Pabile-Keyboards/blob/main/img/p2-pcb-bottom.png">
