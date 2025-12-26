@@ -18,10 +18,10 @@ All Pabile Keyboards are designed and assembled in the Philippines.
 | Item / Version |                                                              Encoder | MX Hotswap | RGB |       | Controller |
 |---|---|---|---|---|---|
 | [P60 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P60-Keyboard)  | Up to 1   | Yes | Yes |    | RP2040 Pico |
-| P48 Keyboard  | Up to 1   | Yes | Yes |    | RP2040 Pico |
+| [P48 Keyboard](https://pabile.wordpress.com/2025/12/18/pabile-48-key-mechanical-keyboard/)  | Up to 1   | Yes | Yes |    | RP2040 Pico |
 | [P45 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P45-Keyboard)    | 1   | Yes | Yes |  [Photos](https://photos.app.goo.gl/VNbTBTBJWnnbAinH7)  | Pro Micro |
 | P45v2 Keyboard    | 1   | Yes | Yes |    | RP2040 Zero |
-| [P42 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard)    | Up to 2   | Yes | v2+ |  [Photos](https://photos.app.goo.gl/NcJWtpGZqN76djiB9) | Pro Micro / Feather 32U4 |
+| [P42 Ortholinear](https://github.com/pabile/Pabile-Keyboards/wiki/P42-Keyboard) [Lite](https://pabile.wordpress.com/2025/12/23/pabile-42-key-lite-choc-v1/)    | Up to 2   | Yes | v2+ |  [Photos](https://photos.app.goo.gl/NcJWtpGZqN76djiB9) | Pro Micro / Feather 32U4 |
 | P42 Staggered                                                                | Up to 1   | Yes | No  |    | Atmega32U4 |
 | [P43 Keyboard](https://github.com/pabile/Pabile-Keyboards/wiki/P43-Keyboard) | No  | Yes | Yes |  [Photos](https://photos.app.goo.gl/vbUMdj54KEcmAFvv6)  | RP2040 Pico |
 | [P40v1 Staggered](https://github.com/pabile/Pabile-Keyboards/tree/main/pcb/p40) | No  | No  | No  |  [Photos](https://photos.app.goo.gl/6xHZjM5DsnhwzV3p6) | Pro Micro |
@@ -49,7 +49,7 @@ All Pabile Keyboards are designed and assembled in the Philippines.
 | [P2 Macropad](https://github.com/pabile/Pabile-Keyboards/wiki/P2-Macropad)      | Up to 1   | Yes | Yes |  [Photos](https://photos.app.goo.gl/MaKPjgtoESiagEt8A) | Pro Micro |
 | P1 | 1   | NA | NA |  | Pro Micro |
 | [STP](https://github.com/pabile/Pabile-Keyboards/wiki/Stabilizer-Test-Pad) | No   | Yes | Yes |  | Pro Micro |
-| OHK | No   | Yes | Yes |  | Pro Micro |
+| [OHK](https://pabile.wordpress.com/2025/12/24/pabile-one-handed-keyboard-ohk/) | No   | Yes | Yes |  | Pro Micro |
 
 
 
